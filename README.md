@@ -7,5 +7,4 @@ This code file is compementary to the scRNA seq analysis of Rstudio file, becaus
 #Normalization (log counts)
 #clustering (statistics, variability graph --> filtering, normalization, umap-->leidenalg)
 ![Variance_Plot](variance_plot.png)
-![Elbow_Plot](elbow_plot)
 ![Clustering](clustering.png)
