@@ -3,6 +3,9 @@ This code file is compementary to the scRNA seq analysis of Rstudio file, becaus
 #doublet removal (scvi model, solo model, filtering)
 #preprocessing (MT-, ribo_genes, sorting) 
 #remove outliers (QC metrics: violin plot-->filtering)
+![Violin_Plot_For_Filtering](violin_plot_for_filtering.png)
 #Normalization (log counts)
 #clustering (statistics, variability graph --> filtering, normalization, umap-->leidenalg)
-
+![Variance_Plot](variance_plot.png)
+![Elbow_Plot](elbow_plot)
+![Clustering](clustering.png)
