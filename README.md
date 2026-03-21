@@ -1,0 +1,8 @@
+This code file is compementary to the scRNA seq analysis of Rstudio file, because it contains an extra analysis of doublet removal, using training models. 
+
+#doublet removal (scvi model, solo model, filtering)
+#preprocessing (MT-, ribo_genes, sorting) 
+#remove outliers (QC metrics: violin plot-->filtering)
+#Normalization (log counts)
+#clustering (statistics, variability graph --> filtering, normalization, umap-->leidenalg)
+
